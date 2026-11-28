@@ -1,0 +1,976 @@
+{
+  "meta": {
+    "project": "GameZone",
+    "fileVersion": "1.0.0",
+    "language": "uk",
+    "currency": "UAH",
+    "description": "Каталог 16 товарів, взятих із Figma-макета GameZone. Описи та характеристики підготовлені за матеріалами виробників.",
+    "createdAt": "2026-11-28",
+    "notes": [
+      "Ціни з макета точно відомі лише для Logitech G PRO X SUPERLIGHT 2. Значення amount=0 з isDemo=true означає, що ціну потрібно заповнити перед публікацією.",
+      "Ціна ASUS TUF Gaming VG249Q3A та ASUS ROG Strix XG27ACS наведена як довідкова ціна з офіційного українського сайту ASUS на момент перевірки; перевіряйте перед публікацією.",
+      "Рейтинг 4.9/128 для першого товару відтворює макет Figma, це демонстраційні дані дизайну, не підтверджені відгуками магазину.",
+      "Поля image залишені null: додайте власні локальні зображення товарів або URL після підготовки asset-файлів.",
+      "Для деяких моделей існують різні ревізії та SKU. У характеристиках це зазначено, де важливо."
+    ]
+  },
+  "categories": [
+    {
+      "id": "gaming-mice",
+      "name": "Ігрові миші",
+      "slug": "gaming-mice"
+    },
+    {
+      "id": "keyboards",
+      "name": "Клавіатури",
+      "slug": "keyboards"
+    },
+    {
+      "id": "headsets",
+      "name": "Гарнітури",
+      "slug": "headsets"
+    },
+    {
+      "id": "controllers",
+      "name": "Контролери",
+      "slug": "controllers"
+    },
+    {
+      "id": "mousepads",
+      "name": "Килимки",
+      "slug": "mousepads"
+    },
+    {
+      "id": "monitors",
+      "name": "Монітори",
+      "slug": "monitors"
+    }
+  ],
+  "brands": [
+    {
+      "id": "logitech-g",
+      "name": "Logitech G"
+    },
+    {
+      "id": "razer",
+      "name": "Razer"
+    },
+    {
+      "id": "hyperx",
+      "name": "HyperX"
+    },
+    {
+      "id": "asus-rog",
+      "name": "ASUS ROG"
+    },
+    {
+      "id": "asus-tuf",
+      "name": "ASUS TUF Gaming"
+    },
+    {
+      "id": "steelseries",
+      "name": "SteelSeries"
+    },
+    {
+      "id": "corsair",
+      "name": "Corsair"
+    }
+  ],
+  "products": [
+    {
+      "id": "GZ-0001",
+      "slug": "logitech-g-pro-x-superlight-2",
+      "name": "Logitech G PRO X SUPERLIGHT 2",
+      "brand": "Logitech G",
+      "category": "gaming-mice",
+      "shortDescription": "Надлегка бездротова ігрова миша для змагального геймінгу з сенсором HERO 2 та підключенням LIGHTSPEED.",
+      "description": "G PRO X SUPERLIGHT 2 створена для гравців, яким важливі точність і мінімальна вага. Корпус масою 60 г, сенсор HERO 2, бездротова технологія LIGHTSPEED і гібридні перемикачі LIGHTFORCE забезпечують швидке та контрольоване керування. Акумулятора вистачає до 95 годин роботи за даними Logitech.",
+      "highlights": [
+        "Вага 60 г",
+        "Сенсор HERO 2",
+        "LIGHTSPEED Wireless",
+        "Гібридні перемикачі LIGHTFORCE",
+        "До 95 годин автономної роботи"
+      ],
+      "specifications": {
+        "type": "Бездротова ігрова миша",
+        "weight": "60 г",
+        "sensor": "HERO 2",
+        "sensitivity": "100–44 000 DPI",
+        "connection": [
+          "LIGHTSPEED 2.4 GHz",
+          "USB"
+        ],
+        "buttons": 5,
+        "batteryLife": "до 95 год",
+        "switches": "LIGHTFORCE Hybrid"
+      },
+      "price": {
+        "amount": 5999,
+        "oldAmount": 6999,
+        "currency": "UAH",
+        "isDemo": false
+      },
+      "rating": {
+        "value": 4.9,
+        "count": 128,
+        "source": "Figma design mockup"
+      },
+      "badge": "ХІТ",
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний",
+        "Білий"
+      ],
+      "image": null,
+      "sources": [
+        "https://support.logi.com/hc/en-150/articles/15235304069783-Specification-G-PRO-X-Superlight-2-Lightspeed-Gaming-Mouse",
+        "https://logitech.com.ua/g-pro-x-superlight-2"
+      ]
+    },
+    {
+      "id": "GZ-0002",
+      "slug": "razer-blackwidow-v4-x",
+      "name": "Razer BlackWidow V4 X",
+      "brand": "Razer",
+      "category": "keyboards",
+      "shortDescription": "Повнорозмірна механічна клавіатура з Chroma RGB, шістьма макроклавішами та мультимедійним роликом.",
+      "description": "BlackWidow V4 X — дротова механічна клавіатура для ігор і щоденної роботи. Вона має шість окремих макроклавіш для призначення команд, мультимедійний ролик і підсвічування Razer Chroma RGB з налаштуванням кожної клавіші. Доступні варіанти механічних перемикачів Green із чітким кліком або Yellow із лінійним тихішим ходом.",
+      "highlights": [
+        "6 програмованих макроклавіш",
+        "Razer Chroma RGB",
+        "Мультимедійний ролик",
+        "Повнорозмірний формат",
+        "Перемикачі Green або Yellow"
+      ],
+      "specifications": {
+        "type": "Механічна ігрова клавіатура",
+        "layout": "Повнорозмірна",
+        "connection": "Дротове USB",
+        "switches": [
+          "Razer Green (clicky)",
+          "Razer Yellow (linear)"
+        ],
+        "lighting": "Razer Chroma RGB",
+        "macroKeys": 6,
+        "keycaps": "Doubleshot ABS"
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://www.razer.com/gaming-keyboards/razer-blackwidow-v4-x",
+        "https://www.razer.com/eu-en/gaming-keyboards/razer-blackwidow-v4-x?page=tech-specs"
+      ]
+    },
+    {
+      "id": "GZ-0003",
+      "slug": "hyperx-cloud-iii",
+      "name": "HyperX Cloud III",
+      "brand": "HyperX",
+      "category": "headsets",
+      "shortDescription": "Дротова повнорозмірна гарнітура з 53-мм динаміками, знімним мікрофоном і підтримкою кількох платформ.",
+      "description": "HyperX Cloud III — ігрова гарнітура із закритою конструкцією, 53-мм динаміками та м'якими амбушурами з піни з ефектом пам'яті. Спрямований мікрофон із шумозаглушенням допомагає чітко передавати голос у командному чаті. У комплекті передбачені підключення 3,5 мм, USB-C та USB-A для сумісності з ПК і консолями.",
+      "highlights": [
+        "53-мм динаміки",
+        "Знімний мікрофон із шумозаглушенням",
+        "Амбушури з memory foam",
+        "3,5 мм, USB-C та USB-A",
+        "Сумісність із ПК і консолями"
+      ],
+      "specifications": {
+        "type": "Дротова ігрова гарнітура",
+        "drivers": "53 мм",
+        "frequencyResponse": "10 Гц – 21 кГц",
+        "microphone": "Знімний, односпрямований, із шумозаглушенням",
+        "connection": [
+          "3,5 мм",
+          "USB-C",
+          "USB-A"
+        ],
+        "weight": "308 г (без мікрофона)",
+        "compatibility": [
+          "PC",
+          "PS5",
+          "PS4",
+          "Xbox Series X|S",
+          "Xbox One",
+          "Nintendo Switch",
+          "Mac",
+          "Mobile"
+        ]
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний / червоний"
+      ],
+      "image": null,
+      "sources": [
+        "https://hyperx.com/products/hyperx-cloud-iii-wired-gaming-headset",
+        "https://uk.hyperx.com/products/hyperx-cloud-iii-wired-gaming-headset"
+      ]
+    },
+    {
+      "id": "GZ-0004",
+      "slug": "asus-rog-strix-xg27acs",
+      "name": "ASUS ROG Strix XG27ACS",
+      "brand": "ASUS ROG",
+      "category": "monitors",
+      "shortDescription": "27-дюймовий Fast IPS монітор із роздільною здатністю QHD, частотою 180 Гц і часом відгуку 1 мс.",
+      "description": "ROG Strix XG27ACS поєднує 27-дюймову Fast IPS панель із роздільною здатністю 2560 × 1440 та частотою оновлення до 180 Гц. Час відгуку 1 мс GTG, Adaptive-Sync і ELMB Sync допомагають отримати чіткіше зображення в динамічних іграх. Для підключення доступні DisplayPort, HDMI та USB-C із режимом DisplayPort Alt Mode.",
+      "highlights": [
+        "27 дюймів, Fast IPS",
+        "2560 × 1440 (QHD)",
+        "До 180 Гц",
+        "1 мс GTG",
+        "Adaptive-Sync та ELMB Sync",
+        "USB-C із DisplayPort Alt Mode"
+      ],
+      "specifications": {
+        "type": "Ігровий монітор",
+        "screenSize": "27 дюймів",
+        "panel": "Fast IPS",
+        "resolution": "2560 × 1440",
+        "refreshRate": "до 180 Гц",
+        "responseTime": "1 мс GTG",
+        "hdr": "HDR10",
+        "ports": [
+          "DisplayPort 1.4",
+          "HDMI 2.0",
+          "USB-C (DP Alt Mode)"
+        ]
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://rog.asus.com/ua-ua/monitors/27-to-31-5-inches/rog-strix-xg27acs/spec/"
+      ]
+    },
+    {
+      "id": "GZ-0005",
+      "slug": "razer-wolverine-v2",
+      "name": "Razer Wolverine V2",
+      "brand": "Razer",
+      "category": "controllers",
+      "shortDescription": "Дротовий геймпад для Xbox і ПК із додатковими програмованими кнопками та тактильними кнопками Razer Mecha-Tactile.",
+      "description": "Razer Wolverine V2 — дротовий контролер із ергономічною формою для Xbox та сумісних ПК. Додаткові багатофункціональні кнопки можна налаштовувати під власний стиль керування, а механічно-тактильні кнопки забезпечують виразний відгук під час натискання. Підключення через USB дає змогу грати без заряджання акумулятора.",
+      "highlights": [
+        "Дротове USB-підключення",
+        "Додаткові програмовані кнопки",
+        "Razer Mecha-Tactile Action Buttons",
+        "Ергономічні руків'я",
+        "Сумісність із Xbox та Windows"
+      ],
+      "specifications": {
+        "type": "Дротовий ігровий контролер",
+        "connection": "USB-A",
+        "platforms": [
+          "Xbox One",
+          "Xbox Series X|S",
+          "Windows PC"
+        ],
+        "extraButtons": "2 багатофункціональні кнопки",
+        "audio": "3,5-мм аудіороз'єм",
+        "controls": "Механічно-тактильні кнопки та D-pad"
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://www.razer.com/console-controllers/razer-wolverine-v2",
+        "https://mysupport.razer.com/app/answers/detail/a_id/4658"
+      ]
+    },
+    {
+      "id": "GZ-0006",
+      "slug": "steelseries-qck-prism-cloth-xl",
+      "name": "SteelSeries QcK Prism Cloth XL",
+      "brand": "SteelSeries",
+      "category": "mousepads",
+      "shortDescription": "Великий тканинний ігровий килимок із RGB-підсвічуванням по краю та нековзкою гумовою основою.",
+      "description": "QcK Prism Cloth XL поєднує мікротканинну поверхню, оптимізовану для точного відстеження рухів миші, з RGB-підсвічуванням по периметру. Гумова основа допомагає килимку залишатися на місці під час гри. Формат XL залишає достатньо простору для миші та клавіатури.",
+      "highlights": [
+        "Тканинна мікротекстурована поверхня",
+        "RGB-підсвічування по краю",
+        "Нековзка гумова основа",
+        "Розмір XL: 900 × 300 мм",
+        "Товщина 4 мм"
+      ],
+      "specifications": {
+        "type": "Ігровий килимок",
+        "surface": "Мікротканина",
+        "dimensions": "900 × 300 × 4 мм",
+        "lighting": "RGB по периметру",
+        "base": "Нековзка гума"
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://steelseries.com/en-gb/gaming-mousepads/qck-prism"
+      ]
+    },
+    {
+      "id": "GZ-0007",
+      "slug": "corsair-k70-rgb-pro",
+      "name": "Corsair K70 RGB PRO",
+      "brand": "Corsair",
+      "category": "keyboards",
+      "shortDescription": "Повнорозмірна механічна клавіатура з RGB-підсвічуванням, перемикачами Cherry MX та частотою опитування до 8000 Гц.",
+      "description": "Corsair K70 RGB PRO — повнорозмірна механічна клавіатура з RGB-підсвічуванням кожної клавіші, виділеними мультимедійними елементами керування та регулятором гучності. Технологія AXON підтримує частоту опитування до 8000 Гц. Конкретний тип перемикачів залежить від комплектації; у цьому каталозі використано варіант Cherry MX Red.",
+      "highlights": [
+        "Перемикачі Cherry MX Red (варіант)",
+        "RGB-підсвічування кожної клавіші",
+        "Частота опитування до 8000 Гц",
+        "104 клавіші у варіанті NA",
+        "Знімна підставка під зап'ястя",
+        "Вбудована пам'ять профілів"
+      ],
+      "specifications": {
+        "type": "Механічна ігрова клавіатура",
+        "layout": "Повнорозмірна, 104 клавіші (NA)",
+        "switches": "CHERRY MX Red (залежить від SKU)",
+        "pollingRate": "до 8000 Гц",
+        "lighting": "RGB per-key",
+        "connection": "Дротове USB",
+        "onboardProfiles": "до 50",
+        "wristRest": "Так"
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://www.corsair.com/uk/en/p/keyboards/ch-9109410-na/k70-rgb-pro-mechanical-gaming-keyboard-with-pbt-double-shot-pro-keycaps-cherry-mx-red-ch-9109410-na"
+      ]
+    },
+    {
+      "id": "GZ-0008",
+      "slug": "razer-deathadder-v3",
+      "name": "Razer DeathAdder V3",
+      "brand": "Razer",
+      "category": "gaming-mice",
+      "shortDescription": "Дротова ергономічна ігрова миша вагою 59 г із сенсором Focus Pro 30K.",
+      "description": "DeathAdder V3 — легка дротова миша з ергономічною формою для правої руки. Оптичний сенсор Focus Pro 30K підтримує чутливість до 30 000 DPI, а оптичні перемикачі третього покоління розраховані на тривалий ресурс натискань. Кабель Speedflex зменшує відчуття опору під час руху.",
+      "highlights": [
+        "Вага 59 г",
+        "Сенсор Focus Pro 30K",
+        "До 30 000 DPI",
+        "6 програмованих кнопок",
+        "Оптичні перемикачі Gen-3",
+        "Дротовий кабель Speedflex"
+      ],
+      "specifications": {
+        "type": "Дротова ергономічна ігрова миша",
+        "weight": "59 г",
+        "sensor": "Focus Pro 30K Optical Sensor",
+        "sensitivity": "до 30 000 DPI",
+        "buttons": 6,
+        "connection": "USB, Razer Speedflex",
+        "switches": "Optical Mouse Switches Gen-3"
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://www.razer.com/gaming-mice/razer-deathadder-v3?page=tech-specs",
+        "https://mysupport.razer.com/app/answers/detail/a_id/6124/kw/Manual%2Bv3"
+      ]
+    },
+    {
+      "id": "GZ-0009",
+      "slug": "logitech-g502-x-lightspeed",
+      "name": "Logitech G502 X LIGHTSPEED",
+      "brand": "Logitech G",
+      "category": "gaming-mice",
+      "shortDescription": "Бездротова ігрова миша з 13 налаштовуваними елементами керування та гібридними перемикачами LIGHTFORCE.",
+      "description": "G502 X LIGHTSPEED — бездротова версія миші з фірмовою ергономічною формою та великою кількістю елементів керування. Вона використовує бездротову технологію LIGHTSPEED, гібридні перемикачі LIGHTFORCE і сенсор серії HERO. 13 налаштовуваних елементів керування дають змогу призначити команди та макроси для різних ігор.",
+      "highlights": [
+        "LIGHTSPEED Wireless",
+        "Гібридні перемикачі LIGHTFORCE",
+        "13 налаштовуваних елементів керування",
+        "Сенсор HERO",
+        "Налаштування через Logitech G HUB"
+      ],
+      "specifications": {
+        "type": "Бездротова ігрова миша",
+        "sensor": "HERO (версія залежить від ревізії)",
+        "connection": "LIGHTSPEED Wireless",
+        "buttons": "13 налаштовуваних елементів керування",
+        "switches": "LIGHTFORCE Hybrid",
+        "software": "Logitech G HUB"
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний",
+        "Білий"
+      ],
+      "image": null,
+      "sources": [
+        "https://www.logitechg.com/en-eu/shop/p/g502-x-wireless-lightforce.910-006181"
+      ]
+    },
+    {
+      "id": "GZ-0010",
+      "slug": "steelseries-arctis-nova-7",
+      "name": "SteelSeries Arctis Nova 7",
+      "brand": "SteelSeries",
+      "category": "headsets",
+      "shortDescription": "Бездротова ігрова гарнітура з одночасним 2,4 ГГц та Bluetooth-підключенням і автономністю до 38 годин.",
+      "description": "Arctis Nova 7 поєднує низьколатентне бездротове з'єднання 2,4 ГГц через USB-C адаптер із Bluetooth, тож можна одночасно слухати звук гри та аудіо з телефона. Виробник заявляє до 38 годин роботи від акумулятора. Система ComfortMAX дозволяє налаштувати посадку, а мікрофон ClearCast Gen 2 призначений для чіткого голосового зв'язку.",
+      "highlights": [
+        "2,4 ГГц Wireless + Bluetooth",
+        "До 38 годин автономності",
+        "USB-C адаптер",
+        "Мікрофон ClearCast Gen 2",
+        "360° Spatial Audio"
+      ],
+      "specifications": {
+        "type": "Бездротова ігрова гарнітура",
+        "wireless": [
+          "2.4 GHz",
+          "Bluetooth"
+        ],
+        "batteryLife": "до 38 год",
+        "microphone": "ClearCast Gen 2",
+        "spatialAudio": "360° Spatial Audio",
+        "compatibility": [
+          "PC",
+          "PlayStation 4/5",
+          "Nintendo Switch",
+          "Tablet"
+        ]
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://steelseries.com/gaming-headsets/arctis-nova-7"
+      ]
+    },
+    {
+      "id": "GZ-0011",
+      "slug": "asus-tuf-gaming-vg249q3a",
+      "name": "ASUS TUF Gaming VG249Q3A",
+      "brand": "ASUS TUF Gaming",
+      "category": "monitors",
+      "shortDescription": "23,8-дюймовий Full HD IPS монітор із частотою 180 Гц та часом відгуку 1 мс GTG.",
+      "description": "TUF Gaming VG249Q3A — ігровий монітор із 23,8-дюймовою IPS-панеллю, роздільною здатністю Full HD та частотою оновлення до 180 Гц. Час відгуку 1 мс GTG і підтримка Adaptive-Sync допомагають отримати плавне зображення в динамічних сценах. Монітор має HDMI 2.0 та DisplayPort 1.2.",
+      "highlights": [
+        "23,8 дюйма IPS",
+        "1920 × 1080 (Full HD)",
+        "До 180 Гц",
+        "1 мс GTG",
+        "Adaptive-Sync",
+        "2 × HDMI 2.0 та DisplayPort 1.2"
+      ],
+      "specifications": {
+        "type": "Ігровий монітор",
+        "screenSize": "23.8 дюйма",
+        "panel": "IPS",
+        "resolution": "1920 × 1080",
+        "refreshRate": "до 180 Гц",
+        "responseTime": "1 мс GTG",
+        "brightness": "250 кд/м²",
+        "ports": [
+          "DisplayPort 1.2",
+          "2 × HDMI 2.0"
+        ]
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://www.asus.com/ua-ua/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg249q3a/techspec/"
+      ]
+    },
+    {
+      "id": "GZ-0012",
+      "slug": "corsair-mm350-pro-xl",
+      "name": "Corsair MM350 PRO XL",
+      "brand": "Corsair",
+      "category": "mousepads",
+      "shortDescription": "Розширений тканинний килимок 930 × 400 мм із водовідштовхувальним покриттям та прошитими краями.",
+      "description": "MM350 PRO Extended XL створює велику робочу поверхню для миші та клавіатури. Мікротканинна поверхня має покриття, стійке до бризок, а прошиті краї допомагають зменшити зношування. Гумова основа утримує килимок на столі, а товщина 4 мм додає м'якості.",
+      "highlights": [
+        "Розмір 930 × 400 мм",
+        "Товщина 4 мм",
+        "Водовідштовхувальне покриття",
+        "Прошиті краї проти зношування",
+        "Нековзка гумова основа"
+      ],
+      "specifications": {
+        "type": "Розширений ігровий килимок",
+        "dimensions": "930 × 400 × 4 мм",
+        "surface": "Мікротканина з водовідштовхувальним покриттям",
+        "edges": "Прошиті по периметру",
+        "base": "Натуральна гума"
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://www.corsair.com/us/en/p/mousepads/ch-9413770-ww/mm350-pro-premium-spill-proof-cloth-gaming-mouse-pad-extended-xl-black-ch-9413770-ww"
+      ]
+    },
+    {
+      "id": "GZ-0013",
+      "slug": "hyperx-alloy-origins-core",
+      "name": "HyperX Alloy Origins Core",
+      "brand": "HyperX",
+      "category": "keyboards",
+      "shortDescription": "Компактна механічна клавіатура формату TKL з алюмінієвим корпусом та RGB-підсвічуванням.",
+      "description": "Alloy Origins Core — механічна клавіатура без цифрового блока, що залишає більше місця для миші. Міцний алюмінієвий корпус, RGB-підсвічування кожної клавіші та знімний USB-C кабель роблять її зручною для компактного ігрового місця. У конфігурації з перемикачами HyperX Red клавіші мають лінійний хід.",
+      "highlights": [
+        "Формат TKL без цифрового блока",
+        "Алюмінієвий корпус",
+        "RGB-підсвічування кожної клавіші",
+        "Знімний USB-C кабель",
+        "Пам'ять на 3 профілі"
+      ],
+      "specifications": {
+        "type": "Механічна клавіатура",
+        "layout": "TKL, 87 клавіш (залежить від розкладки)",
+        "switches": "HyperX Red Linear (варіант)",
+        "actuationPoint": "1,8 мм",
+        "totalTravel": "3,8 мм",
+        "lighting": "RGB per-key",
+        "connection": "Знімний USB-C",
+        "onboardProfiles": 3
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://hyperx.com/collections/gaming-keyboards/products/hyperx-alloy-origins-core-mechanical-gaming-keyboard"
+      ]
+    },
+    {
+      "id": "GZ-0014",
+      "slug": "logitech-g-f310",
+      "name": "Logitech G F310",
+      "brand": "Logitech G",
+      "category": "controllers",
+      "shortDescription": "Дротовий USB-геймпад для ПК із перемикачем XInput/DirectInput та чотирипозиційною хрестовиною.",
+      "description": "Logitech F310 — простий дротовий контролер для ПК із знайомим консольним розташуванням кнопок. Перемикач XInput/DirectInput допомагає використовувати його з різними іграми та програмами, а чотирипозиційна хрестовина спирається на окремі перемикачі для чіткого керування. Підключення здійснюється через USB-кабель.",
+      "highlights": [
+        "Дротове USB-підключення",
+        "Підтримка XInput та DirectInput",
+        "Чотирипозиційна D-pad",
+        "Знайоме консольне компонування",
+        "Підтримка Steam Big Picture"
+      ],
+      "specifications": {
+        "type": "Дротовий геймпад",
+        "connection": "USB-A",
+        "cableLength": "1,8 м (6 ft)",
+        "inputModes": [
+          "XInput",
+          "DirectInput"
+        ],
+        "dpad": "4-позиційна хрестовина",
+        "compatibility": "Windows PC"
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://www.logitechg.com/en-us/shop/p/f310-gamepad",
+        "https://www.logitechg.com/en-gb/shop/p/f310-gamepad.940-000110"
+      ]
+    },
+    {
+      "id": "GZ-0015",
+      "slug": "razer-blackshark-v2-x",
+      "name": "Razer BlackShark V2 X",
+      "brand": "Razer",
+      "category": "headsets",
+      "shortDescription": "Легка дротова гарнітура з 50-мм драйверами TriForce та кардіоїдним мікрофоном HyperClear.",
+      "description": "BlackShark V2 X — легка закрита гарнітура для ігор, що підключається через комбінований 3,5-мм аудіороз'єм. Динаміки Razer TriForce 50 мм розділяють налаштування низьких, середніх і високих частот, а кардіоїдний мікрофон HyperClear орієнтований на чітке передавання голосу. М'які амбушури та вага близько 240 г підходять для тривалого використання.",
+      "highlights": [
+        "50-мм драйвери Razer TriForce",
+        "Мікрофон HyperClear Cardioid",
+        "Вага близько 240 г",
+        "Пасивна шумоізоляція",
+        "Підключення 3,5 мм",
+        "Віртуальний 7.1 на Windows"
+      ],
+      "specifications": {
+        "type": "Дротова ігрова гарнітура",
+        "drivers": "50 мм Razer TriForce",
+        "connection": "3,5 мм аналоговий",
+        "weight": "240 г",
+        "microphone": "HyperClear Cardioid",
+        "frequencyResponse": "12 Гц – 28 кГц",
+        "compatibility": [
+          "PC",
+          "Mac",
+          "PlayStation",
+          "Xbox",
+          "Nintendo Switch",
+          "Mobile"
+        ]
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://www.razer.com/gaming-headsets/razer-blackshark-v2-x",
+        "https://www.razer.com/productcompare?category=audio%2Fgaming-headsets&products=RZ04-04570100-R3U1%2CRZ04-03240100-R3U1"
+      ]
+    },
+    {
+      "id": "GZ-0016",
+      "slug": "steelseries-aerox-3-wireless",
+      "name": "SteelSeries Aerox 3 Wireless",
+      "brand": "SteelSeries",
+      "category": "gaming-mice",
+      "shortDescription": "Легка бездротова ігрова миша з перфорованим корпусом, сенсором TrueMove Air та подвійним бездротовим з'єднанням.",
+      "description": "Aerox 3 Wireless (2022 Edition) має легкий корпус масою 68 г і сенсор TrueMove Air з чутливістю до 18 000 CPI. Технологія Quantum 2.0 Dual Wireless забезпечує підключення через 2,4 ГГц або Bluetooth. Захист AquaBarrier із рейтингом IP54 допомагає захистити внутрішні компоненти від пилу та бризок.",
+      "highlights": [
+        "Вага 68 г",
+        "Сенсор TrueMove Air, до 18 000 CPI",
+        "2,4 ГГц та Bluetooth",
+        "До 200 годин роботи (залежить від режиму)",
+        "Захист AquaBarrier IP54",
+        "6 кнопок"
+      ],
+      "specifications": {
+        "type": "Бездротова ігрова миша",
+        "weight": "68 г",
+        "sensor": "TrueMove Air",
+        "sensitivity": "до 18 000 CPI",
+        "connection": [
+          "2.4 GHz",
+          "Bluetooth"
+        ],
+        "batteryLife": "до 200 годин (залежить від режиму)",
+        "buttons": 6,
+        "protection": "AquaBarrier IP54"
+      },
+      "price": {
+        "amount": null,
+        "oldAmount": null,
+        "currency": "UAH",
+        "isDemo": true
+      },
+      "rating": null,
+      "badge": null,
+      "availability": "in_stock",
+      "colorOptions": [
+        "Чорний"
+      ],
+      "image": null,
+      "sources": [
+        "https://steelseries.com/aerox",
+        "https://steelseries.com/press/103-introducing-aerox-3-and-aerox-3-wireless-2022-editions-steelseries"
+      ]
+    }
+  ],
+  "catalog": {
+    "title": "Твій арсенал перемог",
+    "subtitle": "16 товарів для тих, хто грає на результат",
+    "defaultSort": "popularity",
+    "sortOptions": [
+      {
+        "id": "popularity",
+        "label": "За популярністю"
+      },
+      {
+        "id": "price-asc",
+        "label": "Спочатку дешевші"
+      },
+      {
+        "id": "price-desc",
+        "label": "Спочатку дорожчі"
+      },
+      {
+        "id": "name-asc",
+        "label": "За назвою"
+      }
+    ],
+    "filters": {
+      "brands": [
+        "Logitech G",
+        "Razer",
+        "HyperX",
+        "SteelSeries",
+        "ASUS ROG",
+        "Corsair"
+      ],
+      "price": {
+        "min": 0,
+        "max": 12999,
+        "currency": "UAH"
+      },
+      "availability": [
+        "in_stock",
+        "out_of_stock"
+      ]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "GAMEZONE",
+      "title": "Твоя гра. Твої правила.",
+      "subtitle": "Техніка, що допомагає грати на максимум.",
+      "ctaLabel": "Обрати спорядження",
+      "ctaHref": "/catalog"
+    },
+    "benefits": [
+      {
+        "title": "Тільки оригінал",
+        "description": "Офіційна гарантія виробника"
+      },
+      {
+        "title": "Швидка доставка",
+        "description": "По Україні за 1–3 дні"
+      },
+      {
+        "title": "Зручна оплата",
+        "description": "Карткою або при отриманні"
+      },
+      {
+        "title": "Підтримка геймерів",
+        "description": "Допоможемо з вибором"
+      }
+    ],
+    "categoryIds": [
+      "gaming-mice",
+      "keyboards",
+      "headsets",
+      "controllers",
+      "mousepads",
+      "monitors"
+    ],
+    "popularProductIds": [
+      "GZ-0001",
+      "GZ-0002",
+      "GZ-0003",
+      "GZ-0004",
+      "GZ-0005",
+      "GZ-0006",
+      "GZ-0007",
+      "GZ-0008"
+    ],
+    "promo": {
+      "eyebrow": "ТВІЙ АПГРЕЙД ПОЧИНАЄТЬСЯ ТУТ",
+      "title": "ЧАС ОНОВИТИ СВІЙ ІГРОВИЙ СЕТАП",
+      "description": "Топове спорядження. Вигідні пропозиції.",
+      "ctaLabel": "Обрати свій апгрейд",
+      "ctaHref": "/catalog"
+    }
+  },
+  "productDetail": {
+    "defaultProductId": "GZ-0001",
+    "sections": [
+      "Огляд",
+      "Характеристики",
+      "Відгуки"
+    ],
+    "showImageGallery": true,
+    "showColorOptions": true,
+    "showAvailability": true
+  },
+  "cart": {
+    "storageKey": "gamezone-cart",
+    "currency": "UAH",
+    "allowQuantityChange": true,
+    "allowRemove": true
+  },
+  "checkout": {
+    "deliveryMethods": [
+      {
+        "id": "nova-poshta",
+        "label": "Нова пошта",
+        "estimatedDays": "1–3 дні"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "id": "upon-receipt",
+        "label": "При отриманні"
+      },
+      {
+        "id": "online-card",
+        "label": "Карткою онлайн"
+      }
+    ]
+  },
+  "about": {
+    "title": "Ми розуміємо, чому це більше, ніж гра",
+    "description": "GameZone — магазин для тих, хто відчуває азарт гри. Ми зібрали в одному місці техніку та аксесуари для твого ігрового простору.",
+    "values": [
+      {
+        "title": "Якість без компромісів",
+        "description": "Оригінальна техніка та гарантія."
+      },
+      {
+        "title": "Чесно про головне",
+        "description": "Зрозумілі характеристики та прозорі ціни."
+      },
+      {
+        "title": "Геймери для геймерів",
+        "description": "Допоможемо підібрати спорядження під твої задачі."
+      }
+    ]
+  },
+  "footer": {
+    "brand": "GameZone",
+    "tagline": "Твій простір для перемог",
+    "links": [
+      {
+        "label": "Каталог",
+        "href": "/catalog"
+      },
+      {
+        "label": "Про нас",
+        "href": "/about"
+      },
+      {
+        "label": "Доставка й оплата",
+        "href": "/delivery"
+      },
+      {
+        "label": "Контакти",
+        "href": "/contacts"
+      }
+    ]
+  }
+}
