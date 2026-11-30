@@ -1,0 +1,89 @@
+
+body {
+    background-color: #101014;
+
+}
+
+
+.hero {
+    background-image:
+            linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+            url("../assets/images/hero-bg.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 600px;
+    position: relative;
+}
+
+
+.hero {
+    min-height: 600px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 70px;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.hero-season {
+    display: inline-block;
+    padding: 9px 16px;
+    margin-bottom: 24px;
+    background-color: #29213D;
+    border-radius: 20px;
+    color: #C4B5FD;
+    font-size: 13px;
+    letter-spacing: 1px;
+    font-family: 'Inter', sans-serif;
+}
+
+.hero-text h1 {
+    font-size: 57px;
+    line-height: 1.12;
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    color: aliceblue;
+    margin: 0 0 20px;
+}
+
+.hero-text p {
+    color: #D1D5DB;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+    font-family: 'Inter', sans-serif;
+}
+
+.hero-btns {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 10px;
+    font-family: 'Inter', sans-serif;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: #7C3AED;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+}
+
+.hero-orig {
+    color: #C4B5FD;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+}
