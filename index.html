@@ -17,28 +17,61 @@
 </head>
 <body>
     <!-- Header -->
-<header class="header">
-    <!-- Логотип, навігація, пошук, кошик -->
-    <div class="logo">
-        <h1>G</h1>
-        <a href="index.html">GameZone-shop</a>
-    </div>
-    <div class="navigation">
-        <nav>
-            <a href="html/catalog.html">Каталог</a>
-            <a href="html/about.html">Про нас</a>
+
+    <header class="header">
 
 
-        </nav>
-    </div>
-    <div class="search">
+        <div class="logo">
+            <h1>G</h1>
+            <a href="index.html">GameZone-shop</a>
+        </div>
 
-    </div>
-</header>
+
+        <div class="navigation">
+            <nav>
+                <a href="html/catalog.html">Каталог</a>
+                <a href="#">Акції</a>
+                <a href="html/about.html">Про нас</a>
+            </nav>
+        </div>
+
+
+        <div class="search">
+            <span class="search-icon">⌕</span>
+
+            <input
+                    type="text"
+                    id="productSearch"
+                    placeholder="Пошук товарів і брендів"
+                    autocomplete="off"
+            >
+
+            <span class="search-shortcut">⌘ K</span>
+
+            <div class="search-results" id="searchResults"></div>
+        </div>
+
+
+        <div class="header-actions">
+
+            <a href="#" class="header-icon" aria-label="Профіль">
+                <img src="assets/images/icons/account.png" alt="account icon">
+            </a>
+
+            <a href="html/cart.html" class="cart">
+                <img src="assets/images/icons/cart.png" alt="cart icon">
+
+                <span>Кошик</span>
+                <span class="cart-count">2</span>
+            </a>
+
+        </div>
+
+    </header>
 
 <!-- Hero -->
 <section class="hero">
-    <!-- Головний банер -->
+
     <div class="hero-text">
         <span class="hero-season">НОВИЙ СЕЗОН - НОВИЙ РІВЕНЬ</span>
         <h1>ПІДНІМИ СВІЙ<br> ГЕЙМПЛЕЙ НА<br> НОВИЙ РІВЕНЬ</h1>
@@ -102,7 +135,48 @@
         </div>
 
         <div class="categories-grid">
-            <!-- Тут будуть картки категорій -->
+            <div class="categories-card">
+                <img src="assets/images/products/logitech-g-pro-x-superlight-2.png" alt="mouse">
+                <div class="categories-card-head">
+                    <p>Ігрові миші</p>
+                    <a href="html/catalog.html">↗</a>
+                </div>
+            </div>
+            <div class="categories-card">
+                <img src="assets/images/products/razer-blackwidow-v4-x.png" alt="keyboard">
+                <div class="categories-card-head">
+                        <p>Клавіатури</p>
+                    <a href="html/catalog.html">↗</a>
+                </div>
+            </div>
+            <div class="categories-card">
+                <img src="assets/images/products/asus-rog-strix-xg27acs.png" alt="Monitor">
+                <div class="categories-card-head">
+                    <p>Монітори</p>
+                    <a href="html/catalog.html">↗</a>
+                </div>
+            </div>
+            <div class="categories-card">
+                <img src="assets/images/products/razer-wolverine-v2.png" alt="Gamepad">
+                <div class="categories-card-head">
+                    <p>Контролери</p>
+                    <a href="html/catalog.html">↗</a>
+                </div>
+            </div>
+            <div class="categories-card">
+                <img src="assets/images/products/steelseries-qck-prism-cloth-xl.png" alt="MousePads">
+                <div class="categories-card-head">
+                    <p>Килимки</p>
+                    <a href="html/catalog.html">↗</a>
+                </div>
+            </div>
+            <div class="categories-card">
+                <img src="assets/images/products/steelseries-arctis-nova-7.png" alt="Garniture">
+                <div class="categories-card-head">
+                    <p>Гарнітури</p>
+                    <a href="html/catalog.html">↗</a>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -111,18 +185,18 @@
     <h2>Обирають геймери</h2>
 
     <div class="products-grid" id="popular-products">
-        <!-- Товари будуть вставлені через JS -->
+
     </div>
 </section>
 
 <!-- Promo -->
 <section class="promo">
-    <!-- Промо-банер -->
+
 </section>
 
 <!-- Footer -->
 <footer class="footer">
-    <!-- Інформація та посилання -->
+
 </footer>
     <script src="js/main.js"></script>
 </body>

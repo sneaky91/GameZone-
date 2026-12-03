@@ -1,4 +1,3 @@
-
 {
   "meta": {
     "project": "GameZone",
@@ -11,7 +10,7 @@
       "Ціни з макета точно відомі лише для Logitech G PRO X SUPERLIGHT 2. Значення amount=0 з isDemo=true означає, що ціну потрібно заповнити перед публікацією.",
       "Ціна ASUS TUF Gaming VG249Q3A та ASUS ROG Strix XG27ACS наведена як довідкова ціна з офіційного українського сайту ASUS на момент перевірки; перевіряйте перед публікацією.",
       "Рейтинг 4.9/128 для першого товару відтворює макет Figma, це демонстраційні дані дизайну, не підтверджені відгуками магазину.",
-      "Поля image залишені null: додайте власні локальні зображення товарів або URL після підготовки asset-файлів.",
+      "Поля image заповнені локальними шляхами до зображень товарів з папки assets/images/products/.",
       "Для деяких моделей існують різні ревізії та SKU. У характеристиках це зазначено, де важливо."
     ]
   },
@@ -123,7 +122,7 @@
         "Чорний",
         "Білий"
       ],
-      "image": null,
+      "image": "assets/images/products/logitech-g-pro-x-superlight-2.png",
       "sources": [
         "https://support.logi.com/hc/en-150/articles/15235304069783-Specification-G-PRO-X-Superlight-2-Lightspeed-Gaming-Mouse",
         "https://logitech.com.ua/g-pro-x-superlight-2"
@@ -168,7 +167,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/razer-blackwidow-v4-x.png",
       "sources": [
         "https://www.razer.com/gaming-keyboards/razer-blackwidow-v4-x",
         "https://www.razer.com/eu-en/gaming-keyboards/razer-blackwidow-v4-x?page=tech-specs"
@@ -223,7 +222,7 @@
       "colorOptions": [
         "Чорний / червоний"
       ],
-      "image": null,
+      "image": "assets/images/products/hyperx-cloud-iii.png",
       "sources": [
         "https://hyperx.com/products/hyperx-cloud-iii-wired-gaming-headset",
         "https://uk.hyperx.com/products/hyperx-cloud-iii-wired-gaming-headset"
@@ -271,7 +270,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/asus-rog-strix-xg27acs.png",
       "sources": [
         "https://rog.asus.com/ua-ua/monitors/27-to-31-5-inches/rog-strix-xg27acs/spec/"
       ]
@@ -315,7 +314,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/razer-wolverine-v2.png",
       "sources": [
         "https://www.razer.com/console-controllers/razer-wolverine-v2",
         "https://mysupport.razer.com/app/answers/detail/a_id/4658"
@@ -355,7 +354,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/steelseries-qck-prism-cloth-xl.png",
       "sources": [
         "https://steelseries.com/en-gb/gaming-mousepads/qck-prism"
       ]
@@ -398,7 +397,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/corsair-k70-rgb-pro.png",
       "sources": [
         "https://www.corsair.com/uk/en/p/keyboards/ch-9109410-na/k70-rgb-pro-mechanical-gaming-keyboard-with-pbt-double-shot-pro-keycaps-cherry-mx-red-ch-9109410-na"
       ]
@@ -440,7 +439,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/razer-deathadder-v3.png",
       "sources": [
         "https://www.razer.com/gaming-mice/razer-deathadder-v3?page=tech-specs",
         "https://mysupport.razer.com/app/answers/detail/a_id/6124/kw/Manual%2Bv3"
@@ -482,7 +481,7 @@
         "Чорний",
         "Білий"
       ],
-      "image": null,
+      "image": "assets/images/products/logitech-g502-x-lightspeed.png",
       "sources": [
         "https://www.logitechg.com/en-eu/shop/p/g502-x-wireless-lightforce.910-006181"
       ]
@@ -530,7 +529,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/steelseries-arctis-nova-7.png",
       "sources": [
         "https://steelseries.com/gaming-headsets/arctis-nova-7"
       ]
@@ -576,7 +575,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/asus-tuf-gaming-vg249q3a.png",
       "sources": [
         "https://www.asus.com/ua-ua/displays-desktops/monitors/tuf-gaming/tuf-gaming-vg249q3a/techspec/"
       ]
@@ -615,7 +614,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/corsair-mm350-pro-xl.png",
       "sources": [
         "https://www.corsair.com/us/en/p/mousepads/ch-9413770-ww/mm350-pro-premium-spill-proof-cloth-gaming-mouse-pad-extended-xl-black-ch-9413770-ww"
       ]
@@ -657,7 +656,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/hyperx-alloy-origins-core.png",
       "sources": [
         "https://hyperx.com/collections/gaming-keyboards/products/hyperx-alloy-origins-core-mechanical-gaming-keyboard"
       ]
@@ -700,7 +699,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/logitech-g-f310.png",
       "sources": [
         "https://www.logitechg.com/en-us/shop/p/f310-gamepad",
         "https://www.logitechg.com/en-gb/shop/p/f310-gamepad.940-000110"
@@ -750,7 +749,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/razer-blackshark-v2-x.png",
       "sources": [
         "https://www.razer.com/gaming-headsets/razer-blackshark-v2-x",
         "https://www.razer.com/productcompare?category=audio%2Fgaming-headsets&products=RZ04-04570100-R3U1%2CRZ04-03240100-R3U1"
@@ -797,7 +796,7 @@
       "colorOptions": [
         "Чорний"
       ],
-      "image": null,
+      "image": "assets/images/products/steelseries-aerox-3-wireless.png",
       "sources": [
         "https://steelseries.com/aerox",
         "https://steelseries.com/press/103-introducing-aerox-3-and-aerox-3-wireless-2022-editions-steelseries"
