@@ -1,10 +1,27 @@
-
 body {
     background-color: #101014;
 
 }
+/* Header start  */
 
-<!-- Hero sections start  -->
+.logo {
+    height: 48px;
+    width: 48px;
+}
+
+
+
+
+
+
+
+
+
+
+/* Header end */
+
+
+/* Hero  */
 
 .hero {
     background-image:
@@ -89,6 +106,67 @@ body {
     font-family: 'Inter', sans-serif;
 }
 
+/* Hero ends */
 
-<!-- Hero sections ends  -->
+/* Benefits */
+
+.benefits {
+    width: 100%;
+    background-color: #19191f;
+    padding: 25px 5%;
+    box-sizing: border-box;
+}
+
+.Benefits-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.Benefits-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.benefit-number {
+    color: #8B5CF6;
+    font-size: 22px;
+    font-weight: 800;
+    font-family: 'Inter', sans-serif;
+}
+
+.Benefits-card h4 {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0 0 5px;
+    font-family: 'Inter', sans-serif;
+}
+
+.Benefits-card p {
+    color: #9CA3AF;
+    font-size: 12px;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Benefits ends */
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .Benefits-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .Benefits-cards {
+        grid-template-columns: 1fr;
+    }
+}
 
