@@ -7,8 +7,8 @@
     "description": "Каталог 16 товарів, взятих із Figma-макета GameZone. Описи та характеристики підготовлені за матеріалами виробників.",
     "createdAt": "2026-11-28",
     "notes": [
-      "Ціни з макета точно відомі лише для Logitech G PRO X SUPERLIGHT 2. Значення amount=0 з isDemo=true означає, що ціну потрібно заповнити перед публікацією.",
-      "Ціна ASUS TUF Gaming VG249Q3A та ASUS ROG Strix XG27ACS наведена як довідкова ціна з офіційного українського сайту ASUS на момент перевірки; перевіряйте перед публікацією.",
+      "Ціни та попередні ціни для всіх 16 товарів перенесені зі скриншота каталогу GameZone у Figma.",
+      "Перед реальною публікацією перевірте актуальність цін у постачальників або магазинів.",
       "Рейтинг 4.9/128 для першого товару відтворює макет Figma, це демонстраційні дані дизайну, не підтверджені відгуками магазину.",
       "Поля image заповнені локальними шляхами до зображень товарів з папки assets/images/products/.",
       "Для деяких моделей існують різні ревізії та SKU. У характеристиках це зазначено, де важливо."
@@ -156,10 +156,10 @@
         "keycaps": "Doubleshot ABS"
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 4799,
+        "oldAmount": 5499,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -211,10 +211,10 @@
         ]
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 3499,
+        "oldAmount": 4299,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -259,10 +259,10 @@
         ]
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 12999,
+        "oldAmount": 14999,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -303,10 +303,10 @@
         "controls": "Механічно-тактильні кнопки та D-pad"
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 3999,
+        "oldAmount": 4499,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -343,10 +343,10 @@
         "base": "Нековзка гума"
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 2199,
+        "oldAmount": 2499,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -386,10 +386,10 @@
         "wristRest": "Так"
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 6499,
+        "oldAmount": 7499,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -428,10 +428,10 @@
         "switches": "Optical Mouse Switches Gen-3"
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 2499,
+        "oldAmount": 2999,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -469,10 +469,10 @@
         "software": "Logitech G HUB"
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 5499,
+        "oldAmount": 6499,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -518,10 +518,10 @@
         ]
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 7499,
+        "oldAmount": 8499,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -564,10 +564,10 @@
         ]
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 6499,
+        "oldAmount": 7499,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -603,10 +603,10 @@
         "base": "Натуральна гума"
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 1399,
+        "oldAmount": 1699,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -645,10 +645,10 @@
         "onboardProfiles": 3
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 3699,
+        "oldAmount": 4299,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -688,10 +688,10 @@
         "compatibility": "Windows PC"
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 1199,
+        "oldAmount": 1399,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -738,10 +738,10 @@
         ]
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 1999,
+        "oldAmount": 2499,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,
@@ -785,10 +785,10 @@
         "protection": "AquaBarrier IP54"
       },
       "price": {
-        "amount": null,
-        "oldAmount": null,
+        "amount": 3299,
+        "oldAmount": 3999,
         "currency": "UAH",
-        "isDemo": true
+        "isDemo": false
       },
       "rating": null,
       "badge": null,

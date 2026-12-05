@@ -485,3 +485,39 @@ body {
     font-size: 18px;
 }
 
+
+.popular{
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+
+
+
+.Header_popular{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px 16px;
+    gap: 10px;
+}
+
+
+.Header_popular a{
+    color: #C4B5FD;
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    text-decoration: none;
+}
+
+.Header_popular h2 {
+    color: #FFFFFF;
+    font-size: 32px;
+    font-family: 'Inter', sans-serif;
+}
+
+.popular p {
+    color: #9292A5;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+}
